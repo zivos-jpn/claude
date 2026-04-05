@@ -1,0 +1,26 @@
+{
+  "name": "instagram-reel",
+  "version": "1.0.0",
+  "description": "Instagram Reel creator with Hebrew subtitles using Remotion",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.ts Reel out/reel.mp4 --codec=h264",
+    "prepare-clips": "node scripts/prepare.js"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "openai": "^4.47.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.0"
+  },
+  "remotion": {
+    "entryPoint": "src/index.ts"
+  }
+}
