@@ -1,0 +1,24 @@
+{
+  "name": "remotion-reel",
+  "version": "1.0.0",
+  "description": "Remotion reel video editor - 9:16 format with Hebrew subtitles",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "render": "remotion render ReelComposition out/reel.mp4 --props='{\"videoSrc\":\"./public/input.mp4\"}'",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.222",
+    "@remotion/media-utils": "4.0.222",
+    "remotion": "4.0.222",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "remotion": {
+    "entryPoint": "./src/index.ts"
+  }
+}
