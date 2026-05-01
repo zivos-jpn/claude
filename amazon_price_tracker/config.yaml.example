@@ -1,0 +1,21 @@
+# Amazon Price Tracker — configuration
+# Copy this file to config.yaml and fill in your details.
+
+# ── Email notifications ──────────────────────────────────────────────────────
+email:
+  enabled: false
+  smtp_host: smtp.gmail.com
+  smtp_port: 465        # 465 = SSL, 587 = STARTTLS (set use_tls: false for 587)
+  use_tls: true
+  smtp_user: you@gmail.com
+  smtp_password: "your-app-password"   # Gmail: use an App Password, not your login
+  recipient: you@gmail.com
+
+# ── Telegram notifications ───────────────────────────────────────────────────
+# 1. Create a bot with @BotFather → copy the token
+# 2. Send any message to your bot
+# 3. Visit https://api.telegram.org/bot<TOKEN>/getUpdates to get your chat_id
+telegram:
+  enabled: false
+  bot_token: "123456789:ABCdef..."
+  chat_id: "987654321"
